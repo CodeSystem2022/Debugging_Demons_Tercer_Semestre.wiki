@@ -1,0 +1,1 @@
+* Clonar el proyecto o hacer un pull para tener el local la rama de la semana
