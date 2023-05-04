@@ -1,5 +1,6 @@
 
 	- Crear issue de la semana. 
+        - Crear el milestone de la semana 
 	- Crear rama de la semana. (Nombre de la rama: Semana-#)
 	- Crear issues para cada uno de los miembros del equipo por cada lenguaje.
 	- Aprobar los pull request, solicitar reviews dado el caso.
