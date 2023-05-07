@@ -3,7 +3,7 @@
 * Crear issue de la semana. 
 * Crear rama de la semana. (Nombre de la rama: Semana-#)
 * Craer la carpeta de la semana y poner un archivo .txt
-* Crear issues para cada uno de los miembros del equipo por cada lenguaje.
+* Crear issues para cada uno de los miembros del equipo.
 * Aprobar los pull request, solicitar reviews dado el caso.
 * Cerrar issue de la semana, hacer el merge a dev.
 * Hacer el merge a main.
